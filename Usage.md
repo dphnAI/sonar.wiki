@@ -23,7 +23,7 @@ curl http://localhost:2242/v1/completions \
 }'
 ```
 
-**KoboldAI**
+### KoboldAI
 ```sh
 python -m aphrodite.endpoints.kobold.api_server --model mistralai/Mistral-7B-v0.1 -tp 2
 ```
