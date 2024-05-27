@@ -27,7 +27,7 @@ $ pip install -r requirements-cpu.txt --extra-index-url https://download.pytorch
 3. Build Aphrodite Engine
 
 ```sh
-APHRODITE_TARGET_DEVICE=cpu python setup.py
+APHRODITE_TARGET_DEVICE=cpu python setup.py install
 ```
 
 
