@@ -41,4 +41,4 @@ You can run the engine as normal. There are some points you will need to note:
 
 3. If running on bare-metal, you should probably disable hyper-threading.
 
-4. If you're on a multi-socket machine NUMA, make sure the process uses only a single socket to avoid remote memory access. You can use `numactl` to do this.
+4. If you're on a multi-socket machine with NUMA, make sure the process uses only a single socket to avoid remote memory access. You can use `numactl` to do this.
